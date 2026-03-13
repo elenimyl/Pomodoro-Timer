@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer | Track Your Focus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="timer-message">Please select a timer duration</div>
+
+    <div class="container">
+        <div class="timer">
+            <h1>⌛ Pomodoro Timer</h1>
+
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Start Timer</button>
+                <button class="button" id="short-break">Short Break</button>
+                <button class="button" id="long-break">Long Break</button>
+            </div>
+
+            <main>
+                <div class="pomodoro">
+                    <div id="pomodoro-timer" class="timer-display" data-duration="25:00">
+                        <h2 class="time">25:00</h2>
+                    </div>
+
+                     <div id="short-timer" class="timer-display" data-duration="5:00">
+                        <h2 class="time">05:00</h2>
+                    </div>
+
+                     <div id="long-timer" class="timer-display" data-duration="15:00">
+                        <h2 class="time">15:00</h2>
+                    </div>
+                </div>
+            </main>
+
+            <div class="buttons">
+                <button id="start">Start</button>
+                <button id="pause">Pause</button>
+                <button id="reset">Reset</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
